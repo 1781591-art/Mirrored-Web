@@ -20,5 +20,5 @@ jobs:
         id: mirror
         uses: bridgelightcloud/github-mirror-action@v3
         with:
-          origin: ''
+          origin: 'https://www.desmos.com/scientific'
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
